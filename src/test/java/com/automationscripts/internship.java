@@ -18,7 +18,6 @@ public class internship extends businesspage {
     }
 
         // Enter password
-        login.password("Abcd12345");
 
         // Click on submit button to log in
         login.submit();
